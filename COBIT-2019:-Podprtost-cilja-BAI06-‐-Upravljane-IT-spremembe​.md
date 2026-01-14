@@ -1,3 +1,9 @@
+# Uvod
+Na tej Wiki strani je opisano, kako GitHub podpira cilj BAI06 – Upravljane IT spremembe.
+V projektu smo simulirali razvoj in nadgradnjo aplikacije eVojniInvalid, pri čemer smo za upravljanje sprememb uporabljali GitHub Issues, Projects in Wiki.
+
+***
+
 # 1. Katere prakse cilja BAI06 so podprte v GitHubu
 
 ## BAI06.01 – Evaluate, prioritize and authorize change requests
@@ -32,3 +38,9 @@ GitHub samodejno omogoča spremljanje naslednjih metrik:
 * koliko časa je posamezna sprememba odprta
 * stanje sprememb po posameznih fazah
 * zgodovino sprememb in komentarjev
+
+***
+
+# Zaključek
+GitHub je primerno orodje za osnovno upravljanje IT sprememb, saj omogoča dober pregled nad njihovim stanjem in zgodovino.
+Za popolno skladnost s ciljem BAI06 pa bi bili potrebni dodatni postopki, predvsem na področju formalnega odobravanja sprememb.
