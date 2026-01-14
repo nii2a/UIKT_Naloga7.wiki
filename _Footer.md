@@ -1,4 +1,4 @@
-# eVojniInvalid 🛡️
+# eVojniInvalid
 
 ## Pregled projekta
 Projekt **eVojniInvalid** digitalizira postopek pridobitve statusa vojnega invalida na Ministrstvu za obrambo RS. Cilj je zamenjati zastarelo papirno poslovanje s hitrim, transparentnim in dostopnim e-postopkom.
